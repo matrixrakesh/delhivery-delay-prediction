@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "delhivery-delay-prediction"
+version = "2.0.0"
+description = "Modular OOP Last-Mile Delivery Delay Prediction, Hub Segmentation, and Scoring API"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy==2.5.4",
+    "pandas==3.1.0",
+    "scikit-learn==1.9.1",
+    "joblib==1.6.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
